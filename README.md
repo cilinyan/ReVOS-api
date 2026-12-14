@@ -4,7 +4,8 @@
 
 ⬇️ Get the dataset from: 
 
- - ☁️ [**OneDrive**](https://mailsjlueducn-my.sharepoint.com/:f:/g/personal/yancl9918_mails_jlu_edu_cn/Ek3rFeIbNZtAv8kxVxr5n6sB6g3kbIThTscrq8cNt0zvgA?e=ZeuVzH) **(Recommended)**
+ - 🤗 [**Hugging Face**](https://huggingface.co/datasets/yancl/ReVOS) **(Recommended)**
+ - ☁️ [OneDrive](https://mailsjlueducn-my.sharepoint.com/:f:/g/personal/yancl9918_mails_jlu_edu_cn/Ek3rFeIbNZtAv8kxVxr5n6sB6g3kbIThTscrq8cNt0zvgA?e=ZeuVzH)
  - ☁️ [Baidu Pan](https://pan.baidu.com/s/1StuFnJdLnc5wl3MjndSQ_g?pwd=visa)
 
  Please also check the SHA256 sum of the files to ensure the data intergrity:
